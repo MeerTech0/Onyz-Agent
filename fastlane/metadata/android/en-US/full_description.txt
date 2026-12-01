@@ -1,0 +1,16 @@
+Onyz Agent is a smart AI agent for Android — your personal assistant that manages tasks, builds habits, and automates your daily work.
+
+Meet your agent:
+- Chat with it in plain language (English, Urdu, Roman Urdu)
+- "add task gym at 6pm" — it creates tasks for you
+- "add habit workout" — it builds habits and tracks streaks
+- "aaj ka plan banao" — it plans your day from your tasks and habits
+
+Features:
+- AI chat agent with smart actions
+- Task manager with priorities and due times
+- Habit builder with streak tracking
+- Offline command support
+- Private by design — your data stays on your device
+
+Onyz Agent By Sameer · Created by Onyz Team.
